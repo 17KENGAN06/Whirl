@@ -1,0 +1,12 @@
+@import './fonts.css';
+
+@import 'tailwindcss';
+
+@theme {
+  --font-fraunces: 'Fraunces', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+
+  --color-primary: #1f1f1f;
+  --color-secondary: #0070a0;
+  --color-thirdary: #e6f7ff;
+}
